@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      crossorigin="anonymous"
+    />
+    <title>Hello, world!</title>
+    <style>
+      /* Pin sidebar below the 56px navbar on desktop (lg and up) */
+      @media (min-width: 992px) {
+        .sidebar-sticky {
+          top: 56px;
+          height: calc(100vh - 56px);
+          overflow-y: auto;
+          z-index: 1010;
+          /* Keeps sidebar below the 1020 sticky navbar */
+        }
+      }
+    </style>
+  </head>
+
+  <body class="d-flex flex-column min-vh-100 bg-light">
+    <!-- Sticky Top Navigation -->
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container-fluid px-lg-4">
+          <!-- Mobile Sidebar Toggle Button (visible below lg) -->
+          <button
+            class="btn btn-outline-light d-lg-none me-2"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#sidebarMenu"
+            aria-controls="sidebarMenu"
+          >
+            ☰ Menu
+          </button>
+
+          <a class="navbar-brand fw-bold" href="#">AppDashboard</a>
+
+          <!-- Top Navbar Toggle Button -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#topNav"
+            aria-controls="topNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="topNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Overview</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Settings</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-primary btn-sm ms-lg-3 mt-1" href="#"
+                  >New Project</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Workspace Wrapper -->
+    <div class="container-fluid flex-grow-1 d-flex flex-column">
+      <div class="row flex-grow-1">
+        <!-- Simplified Sticky Full-Height Sidebar -->
+        <aside
+          class="col-lg-3 col-xl-2 offcanvas-lg offcanvas-start sticky-lg-top sidebar-sticky bg-white border-end d-flex flex-column p-3"
+          tabindex="-1"
+          id="sidebarMenu"
+          aria-labelledby="sidebarMenuLabel"
+        >
+          <!-- Mobile Drawer Header (Hidden on Desktop) -->
+          <div class="offcanvas-header border-bottom px-0 pt-0 d-lg-none">
+            <h5 class="offcanvas-title fw-bold" id="sidebarMenuLabel">
+              Navigation
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              data-bs-target="#sidebarMenu"
+              aria-label="Close"
+            ></button>
+          </div>
+
+          <!-- Navigation Links -->
+          <p class="text-uppercase text-muted small fw-bold mb-2">Main Menu</p>
+          <ul class="nav nav-pills flex-column mb-auto gap-1">
+            <li class="nav-item">
+              <a href="#" class="nav-link active" aria-current="page"
+                >Dashboard</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-dark">Analytics</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-dark">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link text-dark">Team Members</a>
+            </li>
+          </ul>
+
+          <!-- Bottom Sidebar Footer -->
+          <hr />
+          <div class="small text-muted">
+            Logged in as <strong>Admin</strong>
+          </div>
+        </aside>
+
+        <!-- Multi-Column Main Content Area -->
+        <main class="col-lg-9 col-xl-10 p-4">
+          <!-- Page Header -->
+          <div
+            class="d-flex justify-content-between align-items-center pb-3 mb-4 border-bottom"
+          >
+            <h1 class="h3 fw-bold mb-0">Dashboard Overview</h1>
+            <span class="badge text-bg-secondary">Updated Today</span>
+          </div>
+
+          <!-- Top 3-Column Metrics Row -->
+          <div class="row g-3 mb-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <h6 class="text-muted text-uppercase small">Active Users</h6>
+                  <h2 class="fw-bold mb-0">1,420</h2>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <h6 class="text-muted text-uppercase small">Open Tasks</h6>
+                  <h2 class="fw-bold mb-0">38</h2>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body">
+                  <h6 class="text-muted text-uppercase small">
+                    Completion Rate
+                  </h6>
+                  <h2 class="fw-bold mb-0">94.2%</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom 2-Column Asymmetric Split -->
+          <div class="row g-4">
+            <div class="col">
+              <h1 class="h3 fw-bold mb-0">Content</h1>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <!-- Sticky Footer -->
+    <footer class="footer mt-auto py-3 bg-dark text-white-50">
+      <div class="container-fluid px-lg-4 text-center text-md-start">
+        <small>&copy; 2026 AppDashboard. Built with Bootstrap 5.3.</small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
